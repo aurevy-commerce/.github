@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="Banner.png" alt="Aurevy Commerce Banner" width="100%" />
+  <img src="assets/Banner.png" alt="Aurevy Commerce Banner" width="100%" />
 </p>
 
 ---
@@ -96,7 +96,7 @@ Have a project in mind or interested in working with us?
 
 ---
  <p align="center">
-  <img src="Isotipo.png" alt="Aurevy Commerce Isotype" width="115" />
+  <img src="assets/Isotipo.png" alt="Aurevy Commerce Isotype" width="115" />
 </p>
 
 
