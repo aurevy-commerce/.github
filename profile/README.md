@@ -117,7 +117,7 @@ Have a project in mind or interested in working with us?
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/Rodrigo-Tripa">
-        <img src="assets/rodrigo_perfil.png" alt="Rodrigo" width="160" />
+        <img src="assets/rodrigo_perfil.jpg" alt="Rodrigo" width="160" />
       </a>
       <br />
       <strong>Rodrigo</strong>
